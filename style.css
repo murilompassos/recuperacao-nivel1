@@ -45,3 +45,10 @@ a:hover {
     color: white;
   }
 }
+
+button {
+  background-color: #8e3f3f;
+  color: white;
+  padding: 15px;
+  border-radius: 20px;
+}
